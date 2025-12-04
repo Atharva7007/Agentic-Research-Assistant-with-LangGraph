@@ -1,0 +1,13 @@
+langchain
+langchain-google-genai
+langchain-community
+langchain-core
+langchain-chroma
+langchain-text-splitters
+langgraph
+chromadb
+tavily-python
+streamlit
+pypdf
+python-dotenv
+sentence-transformers
